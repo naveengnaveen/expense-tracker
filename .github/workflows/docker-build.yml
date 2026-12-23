@@ -30,4 +30,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: YOUR_DOCKERHUB_USERNAME/expense-tracker:latest
+          tags: naveengnaveen/expense-tracker:latest
